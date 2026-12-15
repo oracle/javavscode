@@ -93,7 +93,7 @@ index 140b029030..01dd960595 100644
                  index = paramTable.length - 1;
                  if (method.isVarArgs()) {
 diff --git a/java/refactoring.java/src/org/netbeans/modules/refactoring/java/ui/ChangeParametersPanel.java b/java/refactoring.java/src/org/netbeans/modules/refactoring/java/ui/ChangeParametersPanel.java
-index 2669bc1240..935097f9b9 100644
+index 9dc0c66116..8b1ff67023 100644
 --- a/java/refactoring.java/src/org/netbeans/modules/refactoring/java/ui/ChangeParametersPanel.java
 +++ b/java/refactoring.java/src/org/netbeans/modules/refactoring/java/ui/ChangeParametersPanel.java
 @@ -179,6 +179,7 @@ public class ChangeParametersPanel extends JPanel implements CustomRefactoringPa
@@ -115,7 +115,7 @@ index 2669bc1240..935097f9b9 100644
 -                            MethodTree methodTree = (MethodTree) refactoredObj.resolve(info).getLeaf();
                              final long methodStart = info.getTreeUtilities().findNameSpan(methodTree)[0];
                              Tree tree = methodTree.getReturnType();
-                             returnSpan[0] = tree == null ? methodStart -1 : info.getTrees().getSourcePositions().getStartPosition(info.getCompilationUnit(), tree);
+                             returnSpan[0] = tree == null ? methodStart -1 : info.getTrees().getSourcePositions().getStartPosition(tree);
 @@ -764,19 +764,13 @@ public class ChangeParametersPanel extends JPanel implements CustomRefactoringPa
          List<? extends VariableElement> pars = method.getParameters();
          int originalIndex = 0;
