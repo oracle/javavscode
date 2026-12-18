@@ -366,7 +366,7 @@ java/maven/conf/settings.xml                                          Apache-2.0
 java/maven/conf/toolchains.xml                                        Apache-2.0
 java/maven/lib/aopalliance-1.0.jar                                    Apache-2.0
 java/maven/lib/aopalliance.license                                    Apache-2.0
-java/maven/lib/asm-9.9.1.jar                                          Apache-2.0
+java/maven/lib/asm-9.9.1.jar                                          BSD-INRIA
 java/maven/lib/asm.license                                            Apache-2.0
 java/maven/lib/commons-cli-1.11.0.jar                                 Apache-2.0
 java/maven/lib/commons-cli.license                                    Apache-2.0
