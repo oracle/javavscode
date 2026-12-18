@@ -294,7 +294,7 @@ ide/modules/com-google-guava-failureaccess.jar                        Apache-2.0
 ide/modules/com-google-guava.jar                                      Apache-2.0
 ide/modules/com-googlecode-javaewah-JavaEWAH.jar                      Apache-2.0
 ide/modules/ext/antlr-runtime-3.5.3.jar                               BSD-antlr-runtime3
-ide/modules/ext/antlr4-runtime-4.13.1.jar                             BSD-antlr-runtime4-3
+ide/modules/ext/antlr4-runtime-4.13.2.jar                             BSD-antlr-runtime4-3
 ide/modules/ext/collections-24.0.0.jar                                UPL
 ide/modules/ext/commons-compress-1.27.1.jar                           Apache-2.0
 ide/modules/ext/flexmark-0.64.8.jar                                   BSD-flexmark
@@ -325,11 +325,10 @@ ide/modules/ext/jniutils-24.0.0.jar                                   UPL
 ide/modules/ext/joni-2.2.6.jar                                        MIT-jruby
 ide/modules/ext/json-simple-1.1.1.jar                                 Apache-2.0
 ide/modules/ext/jsoup-1.23.2.jar                                      MIT-jsoup
-ide/modules/ext/junixsocket-common-2.5.1.jar                          Apache-2.0
-ide/modules/ext/junixsocket-native-common-2.5.1.jar                   Apache-2.0
 ide/modules/ext/launcher-common-24.0.0.jar                            UPL
-ide/modules/ext/lucene-analysis-common-9.12.3.jar                     Apache-2.0-lucene
-ide/modules/ext/lucene-core-9.12.3.jar                                Apache-2.0-lucene
+ide/modules/ext/lucene-analysis-common-10.5.1.jar                     Apache-2.0-lucene
+ide/modules/ext/lucene-backward-codecs-10.5.1.jar                     Apache-2.0-lucene
+ide/modules/ext/lucene-core-10.5.1.jar                                Apache-2.0-lucene
 ide/modules/ext/nativeimage-24.0.0.jar                                UPL
 ide/modules/ext/org.eclipse.lsp4j-0.24.0.jar                          EPL-v20
 ide/modules/ext/org.eclipse.lsp4j.debug-0.24.0.jar                    EPL-v20
@@ -349,13 +348,6 @@ ide/modules/ext/truffle-api-24.0.0.jar                                UPL-MIT-jc
 ide/modules/ext/truffle-compiler-24.0.0.jar                           UPL-MIT-jcodings
 ide/modules/ext/truffle-runtime-24.0.0.jar                            UPL-MIT-jcodings
 ide/modules/ext/word-24.0.0.jar                                       UPL
-ide/modules/lib/aarch64/junixsocket-native-2.5.1.dll                  Apache-2.0
-ide/modules/lib/aarch64/libjunixsocket-native-2.5.1.dylib             Apache-2.0
-ide/modules/lib/aarch64/linux/libjunixsocket-native-2.5.1.so          Apache-2.0
-ide/modules/lib/amd64/junixsocket-native-2.5.1.dll                    Apache-2.0
-ide/modules/lib/amd64/linux/libjunixsocket-native-2.5.1.so            Apache-2.0
-ide/modules/lib/riscv64/linux/libjunixsocket-native-2.5.1.so          Apache-2.0
-ide/modules/lib/x86_64/libjunixsocket-native-2.5.1.dylib              Apache-2.0
 ide/modules/slf4j-api.jar                                             MIT-slf4j-22
 ide/modules/slf4j-jdk14.jar                                           MIT-slf4j-22
 java/maven/LICENSE                                                    Apache-2.0
@@ -487,42 +479,42 @@ java/modules/ext/org.eclipse.lsp4j.jsonrpc.debug-0.24.0.jar           EPL-v20
 java/modules/ext/org.eclipse.xtend.lib-2.32.0.jar                     EPL-v20
 java/modules/ext/org.eclipse.xtend.lib.macro-2.32.0.jar               EPL-v20
 java/modules/ext/org.eclipse.xtext.xbase.lib-2.32.0.jar               EPL-v20
-platform/core/asm-9.10.jar                                            BSD-INRIA
-platform/core/asm-commons-9.10.jar                                    BSD-INRIA
-platform/core/asm-tree-9.10.jar                                       BSD-INRIA
+platform/core/asm-9.11.jar                                            BSD-INRIA
+platform/core/asm-commons-9.11.jar                                    BSD-INRIA
+platform/core/asm-tree-9.11.jar                                       BSD-INRIA
 platform/docs/junit-4.13.2-javadoc.jar                                EPL-v10
 platform/docs/junit-4.13.2-sources.jar                                EPL-v10
-platform/docs/junit-jupiter-api-5.10.3-javadoc.jar                    EPL-v20
-platform/docs/junit-jupiter-api-5.10.3-sources.jar                    EPL-v20
-platform/docs/junit-jupiter-engine-5.10.3-javadoc.jar                 EPL-v20
-platform/docs/junit-jupiter-engine-5.10.3-sources.jar                 EPL-v20
-platform/docs/junit-jupiter-params-5.10.3-javadoc.jar                 EPL-v20
-platform/docs/junit-jupiter-params-5.10.3-sources.jar                 EPL-v20
+platform/docs/junit-jupiter-api-5.14.4-javadoc.jar                    EPL-v20
+platform/docs/junit-jupiter-api-5.14.4-sources.jar                    EPL-v20
+platform/docs/junit-jupiter-engine-5.14.4-javadoc.jar                 EPL-v20
+platform/docs/junit-jupiter-engine-5.14.4-sources.jar                 EPL-v20
+platform/docs/junit-jupiter-params-5.14.4-javadoc.jar                 EPL-v20
+platform/docs/junit-jupiter-params-5.14.4-sources.jar                 EPL-v20
 platform/docs/opentest4j-1.3.0-javadoc.jar                            Apache-2.0
 platform/docs/opentest4j-1.3.0-sources.jar                            Apache-2.0
-platform/docs/testng-7.11.0-javadoc.jar                               Apache-2.0+MIT+testng
+platform/docs/testng-7.12.0-javadoc.jar                               Apache-2.0+MIT+testng
 platform/lib/nbexec.dll                                               Apache-2.0
 platform/lib/nbexec.exe                                               Apache-2.0
 platform/lib/nbexec64.dll                                             Apache-2.0
 platform/lib/nbexec64.exe                                             Apache-2.0
-platform/modules/ext/commons-io-2.18.0.jar                            Apache-2.0
+platform/modules/ext/commons-io-2.22.0.jar                            Apache-2.0
 platform/modules/ext/flatlaf-3.7.2.jar                                Apache-2.0
 platform/modules/ext/hamcrest-core-1.3.jar                            BSD-hamcrest
 platform/modules/ext/jcommander-1.85.jar                              Apache-2.0
 platform/modules/ext/jersey2/jakarta.inject-2.6.1.jar                 EPL-v20
 platform/modules/ext/jna-5.19.1.jar                                   Apache-2.0
 platform/modules/ext/jna-platform-5.19.1.jar                          Apache-2.0
-platform/modules/ext/jsvg-1.7.1.jar                                   MIT-jsvg
+platform/modules/ext/jsvg-1.7.2.jar                                   MIT-jsvg
 platform/modules/ext/junit-4.13.2.jar                                 EPL-v10
-platform/modules/ext/junit-jupiter-api-5.10.3.jar                     EPL-v20
-platform/modules/ext/junit-jupiter-engine-5.10.3.jar                  EPL-v20
-platform/modules/ext/junit-jupiter-params-5.10.3.jar                  EPL-v20
+platform/modules/ext/junit-jupiter-api-5.14.4.jar                     EPL-v20
+platform/modules/ext/junit-jupiter-engine-5.14.4.jar                  EPL-v20
+platform/modules/ext/junit-jupiter-params-5.14.4.jar                  EPL-v20
 platform/modules/ext/opentest4j-1.3.0.jar                             Apache-2.0
-platform/modules/ext/org.eclipse.osgi_3.9.1.nb10.jar                  OSGi
+platform/modules/ext/org.apache.felix.main-7.0.5.jar                  Apache-2.0
 platform/modules/ext/osgi.cmpn-7.0.0.jar                              Apache-2.0
 platform/modules/ext/osgi.core-8.0.0.jar                              Apache-2.0
-platform/modules/ext/slf4j-api-2.0.17.jar                             MIT-slf4j-22
-platform/modules/ext/testng-7.11.0.jar                                Apache-2.0+MIT+testng
+platform/modules/ext/slf4j-api-2.0.20.jar                             MIT-slf4j-22
+platform/modules/ext/testng-7.12.0.jar                                Apache-2.0+MIT+testng
 platform/modules/ext/testng-ant-1.0.0.jar                             Apache-2.0
 platform/modules/lib/aarch64/jnidispatch-nb.dll                       Apache-2.0
 platform/modules/lib/aarch64/libjnidispatch-nb.jnilib                 Apache-2.0
@@ -1927,21 +1919,13 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 Julian Seward, jseward@acm.org
 
 ===
-junixsocket
+Apache Felix Main
+Copyright 2006-2022 The Apache Software Foundation
 
-Copyright 2009-2021 Christian Kohlschütter
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
+This product includes software developed at
+The OSGi Alliance (http://www.osgi.org/).
+Copyright (c) OSGi Alliance (2000, 2020).
+Licensed under the Apache License 2.0.
 
 ===
 Apache XML Commons Resolver
@@ -1957,7 +1941,7 @@ Copyright 2002-2023 The Apache Software Foundation
 
 ===
 Apache Commons IO
-Copyright 2002-2024 The Apache Software Foundation
+Copyright 2002-2026 The Apache Software Foundation
 
 ===
 Apache Commons Codec
@@ -1969,7 +1953,7 @@ Copyright 2001-2025 The Apache Software Foundation
 
 ===
 Apache Commons Logging
-Copyright 2001-2024 The Apache Software Foundation
+Copyright 2001-2026 The Apache Software Foundation
 
 ===
 Kotlin Compiler
@@ -4874,7 +4858,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ======
 ========================= BSD-antlr-runtime4-3 =========================
 
-Use of Antlr version 4.13.1 is governed by the terms of the license below:
+Use of Antlr version 4.13.2 is governed by the terms of the license below:
 
  [The "BSD license"]
 Copyright (c) 2012-2022 The ANTLR Project. All rights reserved.
@@ -8489,89 +8473,6 @@ EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES
 OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
 IN THE SOFTWARE.
-
-
-
-===
-======
-========================= OSGi =========================
-
-------------------------------------------------------------
-The files are available in source code form under the Eclipse Public License at:
-http://wiki.netbeans.org/DevFaqEpl3rdPartySources
-
-All past Contributors to the code disclaim all warranties and conditions,
-express and implied, including warranties or conditions of title and non-infringement,
-and implied warranties or conditions of merchantability and fitness for a particular
-purpose.  In addition, such Contributors are not liable for any damages, including
-direct, indirect, special, incidental and consequential damages, such as lost profits.
-
-Any provisions of the Oracle license agreement that differ from the
-Eclipse Public License are offered by Oracle alone and not by any other party.
-------------------------------------------------------------
-
-
-The Eclipse Foundation makes available all content in this plug-in ("Content").
-Unless otherwise indicated below, the Content is provided to you under the
-terms and conditions of the Eclipse Public License Version 1.0 ("EPL"). A copy
-of the EPL is available at http://www.eclipse.org/legal/epl-v10.html. For
-purposes of the EPL, "Program" will mean the Content.
-
-If you did not receive this Content directly from the Eclipse Foundation, the
-Content is being redistributed by another party ("Redistributor") and different
-terms and conditions may apply to your use of any object code in the Content.
-Check the Redistributor's license that was provided with the Content. If no
-such license exists, contact the Redistributor. Unless otherwise indicated
-below, the terms and conditions of the EPL still apply to any source code in
-the Content and such source code may be obtained at http://www.eclipse.org.
-
-Third Party Content
-
-The Content includes items that have been sourced from third parties as set out
-below. If you did not receive this Content directly from the Eclipse
-Foundation, the following is provided for informational purposes only, and you
-should look to the Redistributor's license for terms and conditions of use.
-
-OSGi Materials
-
-All files in the following sub-directories (and their sub-directories):
-
-  • org/osgi
-
-and the following files (which may not be present in all cases):
-
-  • osgi/ee.foundation.jar
-  • osgi/ee.minimum.jar
-  • osgi/osgi.jar
-
-shall be defined as the "OSGi Materials." The OSGi Materials are:
-
-    Copyright (c) 2000, 2006
-
-    OSGi Alliance Bishop Ranch 6
-    2400 Camino Ramon, Suite 375
-    San Ramon, CA 94583 USA
-
-    All Rights Reserved.
-
-The OSGi Materials are provided to you under the terms and conditions of the
-Apache License, Version 2.0. A copy of the license is contained in the file
-LICENSE-2.0.txt and is also available at http://www.apache.org/licenses/
-LICENSE-2.0.html.
-
-Implementation of certain elements of the OSGi Materials may be subject to
-third party intellectual property rights, including without limitation, patent
-rights (such a third party may or may not be a member of the OSGi Alliance).
-The OSGi Alliance and its members are not responsible and shall not be held
-responsible in any manner for identifying or failing to identify any or all
-such third party intellectual property rights.
-
-OSGi™ is a trademark, registered trademark, or service mark of The OSGi
-Alliance in the US and other countries. Java is a trademark, registered
-trademark, or service mark of Sun Microsystems, Inc. in the US and other
-countries. All other trademarks, registered trademarks, or service marks used
-in the Content are the property of their respective owners and are hereby
-recognized.
 
 
 

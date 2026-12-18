@@ -96,13 +96,13 @@ index 77e542517b..a65ff8a8c2 100644
  Origin: https://github.com/google/guava
  Description: Guava is a set of core libraries that includes new collection types (such as multimap and multiset), immutable collections, a graph library, and utilities for concurrency, I/O, hashing, primitives, strings, and more.
 diff --git a/ide/c.google.guava/nbproject/project.properties b/ide/c.google.guava/nbproject/project.properties
-index 66664d9bff..8b4f7c5e8b 100644
+index 9dea43803d..f07ca045ef 100644
 --- a/ide/c.google.guava/nbproject/project.properties
 +++ b/ide/c.google.guava/nbproject/project.properties
 @@ -17,6 +17,6 @@
  javac.compilerargs=-Xlint -Xlint:-serial
  javac.release=8
- spec.version.base=27.26.0
+ spec.version.base=27.27.0
 -release.external/guava-33.4.6-jre.jar=modules/com-google-guava.jar
 +release.external/guava-33.7.2-jre.jar=modules/com-google-guava.jar
  is.autoload=true
